@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Runtime uploads and generated files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs and local tooling
+*.log
+npm-debug.log*
+.DS_Store
+DS_Store
+Thumbs.db
+
+# Build output
+frontend/dist/
+backend/coverage/
