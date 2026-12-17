@@ -1,4 +1,3 @@
-# 🏥 Arogyata.io — Smart Hospital Management System
 
 # 🏥 Arogyata.io — Smart Hospital Management System
 
