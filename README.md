@@ -1,15 +1,19 @@
 # 🏥 Arogyata.io — Smart Hospital Management System
 
+# 🏥 Arogyata.io — Smart Hospital Management System
+
 <p align="center">
-  **A Full-Stack MERN Application for Smarter, More Efficient Hospital Management**
+  <strong>A Full-Stack MERN Application for Smarter, More Efficient Hospital Management</strong>
 </p>
 
 <p align="center">
-  ![MERN](https://img.shields.io/badge/Stack-MERN-3C873A?style=for-the-badge)
-  ![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-  ![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+  <img src="https://img.shields.io/badge/Stack-MERN-3C873A?style=for-the-badge" alt="MERN Stack"/>
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 </p>
+
+---
 
 ---
 
@@ -334,7 +338,10 @@ B.Tech — Computer Science and Engineering
 Interested in Software Engineering, Full-Stack Development, Machine Learning, and building impactful technology solutions.
 
 - **GitHub:** [awasthishambhavi01-wq](https://github.com/awasthishambhavi01-wq)
-- **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/shambhavi-awasthi-5472782aa/))
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shambhavi-awasthi-5472782aa/)
+
+---
+
 
 ---
 
@@ -343,10 +350,6 @@ Interested in Software Engineering, Full-Stack Development, Machine Learning, an
 </p>
 
 <p align="center">
-  **Building smarter healthcare experiences through technology.** ❤️
+  <strong>Building smarter healthcare experiences through technology. ❤️</strong>
 </p>
-\</p>
 
-\<p align="center">
-&#x20; \<i>Building smarter healthcare experiences through technology.\</i>
-\</p>
