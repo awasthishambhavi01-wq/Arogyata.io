@@ -1,8 +1,15 @@
 # 🏥 Arogyata.io — Smart Hospital Management System
 
-\<p align="center">   \<strong>A Full-Stack MERN Application for Smarter, More Efficient Hospital Management.\</strong> \</p>
+<p align="center">
+  **A Full-Stack MERN Application for Smarter, More Efficient Hospital Management**
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Hospital%20Management-blue?style=for-the-badge](https://img.shields.io/badge/Project-Hospital%20Management-blue?style=for-the-badge)" alt="Project"/>   \<img src="[https://img.shields.io/badge/Stack-MERN-green?style=for-the-badge](https://img.shields.io/badge/Stack-MERN-green?style=for-the-badge)" alt="MERN Stack"/>   \<img src="[https://img.shields.io/badge/Backend-Node.js-brightgreen?style=for-the-badge](https://img.shields.io/badge/Backend-Node.js-brightgreen?style=for-the-badge)" alt="Node.js"/>   \<img src="[https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge](https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge)" alt="MongoDB"/> \</p>
+<p align="center">
+  ![MERN](https://img.shields.io/badge/Stack-MERN-3C873A?style=for-the-badge)
+  ![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+  ![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+</p>
 
 ---
 
@@ -12,33 +19,30 @@
 
 Built using the **MERN stack (MongoDB, Express.js, React.js, and Node.js)**, the application provides role-based access and dedicated workflows for patients, doctors, administrators, and hospital employees.
 
-From patient management and appointment scheduling to laboratory reports, pharmacy operations, and billing, Arogyata.io aims to bring essential hospital services together in one integrated system.
+From patient management and appointment scheduling to laboratory reports, pharmacy operations, and billing, Arogyata.io brings essential hospital services together in one integrated platform.
 
 ## ✨ Key Features
 
-### 👤 Role-Based Authentication
-
-- Secure user registration and login.
+### 🔐 Authentication & Authorization
+- User registration and login.
 - JWT-based authentication.
-- Role-based authorization for Patients, Doctors, Admins, and Employees.
+- Role-based access control for Patients, Doctors, Admins, and Employees.
 - Protected API routes using authentication middleware.
+- Password hashing using bcrypt.
 
 ### 🧑‍⚕️ Patient Management
-
 - Patient profile creation and management.
 - Patient information retrieval.
 - Access to appointments and medical information.
 - Patient-related records and reports.
 
 ### 🩺 Doctor Management
-
 - Doctor registration and profile management.
 - Department and specialization information.
 - Doctor availability management.
 - Access to assigned patients and appointments.
 
 ### 📅 Appointment Management
-
 - Book appointments with doctors.
 - View appointment details.
 - Reschedule and cancel appointments.
@@ -46,29 +50,25 @@ From patient management and appointment scheduling to laboratory reports, pharma
 - Appointment workflow management.
 
 ### 🧪 Laboratory Management
-
 - Request laboratory tests.
 - Manage pending lab reports.
 - Upload laboratory reports in PDF format.
 - Retrieve patient-specific laboratory reports.
-- File handling using Multer.
+- File upload handling using Multer.
 
 ### 💊 Pharmacy Management
-
 - Add and manage medicines.
 - Track medicine stock.
 - Identify low-stock medicines.
 - Manage prescriptions.
 
-### 💳 Billing & Payment Management
-
+### 💳 Billing & Payments
 - Generate patient bills.
 - Retrieve billing information.
 - Track payment status.
 - Razorpay order creation and payment verification APIs.
 
-### 📊 Admin & Reports
-
+### 📊 Admin Dashboard & Reports
 - Dashboard statistics.
 - Patient, doctor, and employee management.
 - Appointment overview.
@@ -76,68 +76,45 @@ From patient management and appointment scheduling to laboratory reports, pharma
 - Department and hospital reports.
 - Recent activity information.
 
-### 🔔 Notifications
-
-- Notification management.
-- Retrieve notifications.
+### 🔔 Notification Management
+- Create and retrieve notifications.
 - Track unread notifications.
 - Mark notifications as read.
+- Manage notification records.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
-| Category            | Technologies                  |
-| ------------------- | ----------------------------- |
-| Frontend            | React.js, Vite, Tailwind CSS  |
-| Backend             | Node.js, Express.js           |
-| Database            | MongoDB, Mongoose             |
-| Authentication      | JSON Web Tokens (JWT), bcrypt |
-| API Testing         | Postman                       |
-| File Uploads        | Multer                        |
-| Payment Integration | Razorpay                      |
-| Development Tools   | VS Code, Git, GitHub          |
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JWT, bcrypt |
+| API Testing | Postman |
+| File Uploads | Multer |
+| Payment Integration | Razorpay |
+| Development Tools | VS Code, Git, GitHub |
 
 ---
 
 ## 🏗️ System Architecture
 
-Arogyata.io follows a client-server architecture.
+Arogyata.io follows a client-server architecture in which the React frontend communicates with the Express backend through REST APIs.
 
-```text
-                 ┌────────────────────────┐
-                 │       Frontend         │
-                 │    React + Vite        │
-                 │      Tailwind CSS      │
-                 └───────────┬────────────┘
-                             │
-                         HTTP / REST
-                             │
-                 ┌───────────▼────────────┐
-                 │       Backend          │
-                 │    Node.js + Express   │
-                 └───────────┬────────────┘
-                             │
-                 ┌───────────▼────────────┐
-                 │    Middleware Layer    │
-                 │                        │
-                 │  JWT Authentication    │
-                 │  Role Authorization    │
-                 │  Request Validation    │
-                 └───────────┬────────────┘
-                             │
-                 ┌───────────▼────────────┐
-                 │     Controllers        │
-                 │                        │
-                 │  Business Logic        │
-                 │  API Operations        │
-                 └───────────┬────────────┘
-                             │
-                 ┌───────────▼────────────┐
-                 │       MongoDB          │
-                 │     Mongoose ODM       │
-                 └────────────────────────┘
+```mermaid
+flowchart TD
+    A["React Frontend<br/>Vite + Tailwind CSS"] -->|HTTP / REST API| B["Express.js Server"]
+    B --> C["Authentication & Authorization<br/>JWT Middleware"]
+    C --> D["Controllers<br/>Business Logic"]
+    D --> E["Mongoose Models"]
+    E --> F[("MongoDB Database")]
+    D --> G["Multer<br/>File Uploads"]
+    D --> H["Razorpay APIs"]
 ```
+
+---
 
 ## 📁 Project Structure
 
@@ -150,32 +127,51 @@ Arogyata.io/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   ├── server.js
+│   ├── uploads/
+│   ├── .env
 │   ├── package.json
-│   └── .env
+│   ├── package-lock.json
+│   └── server.js
 │
 ├── frontend/
-│   ├── src/
 │   ├── public/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── .gitignore
 │   └── package.json
 │
 ├── .gitignore
 └── README.md
 ```
 
-*Note: The structure above shows the main project organization. Individual frontend and backend files may vary as development progresses.*
-
 ---
 
 ## ⚙️ Getting Started
 
-Follow these steps to run Arogyata.io locally.
+Follow these instructions to set up and run Arogyata.io locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js and npm
+- MongoDB Atlas or MongoDB Community Server
+- Git
+- A code editor such as VS Code
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Arogyata.io.git
+git clone https://github.com/awasthishambhavi01-wq/Arogyata.io.git
 ```
+
+Navigate to the project directory:
 
 ```bash
 cd Arogyata.io
@@ -195,9 +191,9 @@ Install dependencies:
 npm install
 ```
 
-Create a `.env` file in the backend directory and configure your environment variables.
+Create a `.env` file inside the backend directory.
 
-Example configuration (use the exact variable names expected by your backend):
+Example configuration:
 
 ```env
 PORT=5000
@@ -208,13 +204,15 @@ RAZORPAY_KEY_ID=your_razorpay_key
 RAZORPAY_KEY_SECRET=your_razorpay_secret
 ```
 
+Use the exact environment variable names required by your backend configuration.
+
 Start the backend server:
 
 ```bash
 npm run dev
 ```
 
-Backend runs at:
+Backend URL:
 
 ```text
 http://localhost:5000
@@ -222,7 +220,7 @@ http://localhost:5000
 
 ### 3. Frontend Setup
 
-Open a new terminal:
+Open a new terminal and navigate to the frontend directory:
 
 ```bash
 cd frontend
@@ -236,7 +234,7 @@ npm install
 
 Configure the frontend API base URL according to your Axios configuration.
 
-Start the frontend:
+Start the frontend development server:
 
 ```bash
 npm run dev
@@ -248,12 +246,12 @@ Open the local URL displayed by Vite in your browser.
 
 Arogyata.io uses MongoDB as its primary database.
 
-You can use:
+You can configure either:
 
-- MongoDB Atlas (Cloud Database)
-- MongoDB Community Server (Local Database)
+- MongoDB Atlas — Cloud database.
+- MongoDB Community Server — Local database.
 
-Make sure your MongoDB connection string is correctly configured in the backend environment variables.
+Ensure that your MongoDB connection string is correctly configured in the backend environment variables.
 
 ---
 
@@ -266,11 +264,11 @@ The backend incorporates:
 - JWT-based authentication.
 - Password hashing using bcrypt.
 - Role-based access control.
-- Protected routes and API endpoints.
+- Protected API endpoints.
 - Environment variables for sensitive credentials.
 - Server-side payment verification.
 
-**Important:** Never commit your `.env` file, database credentials, JWT secrets, or payment gateway secrets to GitHub.
+**Security Note:** Never commit your `.env` file, database credentials, JWT secrets, or payment gateway secrets to GitHub.
 
 ---
 
@@ -280,56 +278,43 @@ Backend REST APIs are tested using **Postman**.
 
 The application includes API modules for:
 
-| Module         | Functionality                     |
-| -------------- | --------------------------------- |
+| Module | Functionality |
+|---|---|
 | Authentication | Registration, login, current user |
-| Patients       | Patient profiles and records      |
-| Doctors        | Doctor profiles and availability  |
-| Appointments   | Booking and appointment status    |
-| Billing        | Bill generation and payments      |
-| Pharmacy       | Medicines and prescriptions       |
-| Laboratory     | Test requests and report uploads  |
-| Admin          | Hospital administration           |
-| Reports        | Hospital analytics and statistics |
-| Notifications  | Notification management           |
+| Patients | Patient profiles and records |
+| Doctors | Doctor profiles and availability |
+| Appointments | Booking and appointment status |
+| Billing | Bill generation and payments |
+| Pharmacy | Medicines and prescriptions |
+| Laboratory | Test requests and report uploads |
+| Admin | Hospital administration |
+| Reports | Hospital analytics and statistics |
+| Notifications | Notification management |
 
 ---
 
-## 🚧 Project Status
+## 🚧 Development Status
 
 Arogyata.io is an actively developed project.
 
-| Component                 | Status                   |
-| ------------------------- | ------------------------ |
-| Backend API development   | Implemented              |
-| JWT authentication        | Implemented              |
-| Role-based authorization  | Implemented              |
-| MongoDB integration       | Implemented              |
-| Appointment management    | Implemented and tested   |
-| Laboratory report uploads | Implemented and tested   |
-| Pharmacy management       | Implemented and tested   |
-| Billing management        | Implemented and tested   |
-| Razorpay integration      | implemented              |
-| Frontend integration      | Implimented              |
+| Component | Status |
+|---|---|
+| Backend API development | Implemented |
+| JWT authentication | Implemented |
+| Role-based authorization | Implemented |
+| MongoDB integration | Implemented |
+| Appointment management | Implemented and tested |
+| Laboratory report uploads | Implemented and tested |
+| Pharmacy management | Implemented and tested |
+| Billing management | Implemented and tested |
+| Razorpay integration | Implemented and tested |
+| Frontend application | Built |
+| Frontend-backend integration | Built |
 
-
----
-
-## 🎯 Project Goals
-
-The primary goal of Arogyata.io is to build a centralized hospital management platform that:
-
-- Reduces manual administrative work.
-- Improves coordination between hospital departments.
-- Simplifies patient and appointment management.
-- Makes medical information easier to access.
-- Streamlines billing, pharmacy, and laboratory workflows.
 
 ---
 
 ## 🔮 Future Enhancements
-
-Potential improvements planned for future development:
 
 - Online deployment and cloud hosting.
 - Real-time notifications.
@@ -344,17 +329,22 @@ Potential improvements planned for future development:
 
 **Shambhavi Awasthi**
 
-B.Tech Computer Science and Engineering
+B.Tech — Computer Science and Engineering
 
 Interested in Software Engineering, Full-Stack Development, Machine Learning, and building impactful technology solutions.
 
-- GitHub: [github](https://github.com/awasthishambhavi01-wq)
-
+- **GitHub:** [awasthishambhavi01-wq](https://github.com/awasthishambhavi01-wq)
+- **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/shambhavi-awasthi-5472782aa/))
 
 ---
 
-\<p align="center">
-&#x20; \<strong>⭐ If you find Arogyata.io interesting, consider giving this repository a star!\</strong>
+<p align="center">
+  ⭐ If you find Arogyata.io interesting, consider giving this repository a star!
+</p>
+
+<p align="center">
+  **Building smarter healthcare experiences through technology.** ❤️
+</p>
 \</p>
 
 \<p align="center">
