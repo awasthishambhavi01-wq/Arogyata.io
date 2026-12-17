@@ -307,11 +307,11 @@ Arogyata.io is an actively developed project.
 | MongoDB integration       | Implemented              |
 | Appointment management    | Implemented and tested   |
 | Laboratory report uploads | Implemented and tested   |
-| Pharmacy management       | Backend APIs implemented |
-| Billing management        | Backend APIs implemented |
-| Razorpay integration      | Backend APIs implemented |
-| Frontend integration      | In progress              |
-| Public deployment         | Not yet deployed         |
+| Pharmacy management       | Implemented and tested   |
+| Billing management        | Implemented and tested   |
+| Razorpay integration      | implemented              |
+| Frontend integration      | Implimented              |
+
 
 ---
 
